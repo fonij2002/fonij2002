@@ -2,58 +2,11 @@
 
 > My Life Motto: “What do we build for, if not to lessen each other’s hardship?”
 
-> Follow my journey on [The Builder Notes](https://t.me/the_builder_notes)
-
 - I enjoy turning ideas into real products by combining technology, product thinking, and execution.
  
 - I've built web, and mobile products from concept to MVP as a technical co-founder and product builder.
 
-- I'm currently focused on building meaningful products, validating ideas, and documenting what I learn along the way.
-
-
-## Products I've Built
-
-
-### BazarVam - A conversational marketplace for buying and selling loan entitlements
-
-**Built for**: Connecting loan buyers and verified brokers through a chat-first experience.
-
-**Impact**:
-
-- MVP launched
-- 170+ registered users
-- Currently acquiring early users
-
-**My Role**: Technical Co-founder · Product Architecture · Full-stack Development
-
----
-
-### Gold Trading Marketplace - A mobile and web marketplace for digital gold trading
-
-**Built for**: Helping users securely discover, buy, and sell gold through a modern digital experience.
-
-**Impact**:
-
-- Android MVP delivered
-- Responsive web application
-- Ready for client validation
-
-**My Role**: Full-Stack Developer · Mobile & Backend Development
-
----
-
-### WizzyList - An open-source wishlist application for creating and sharing wishlists
-
-**Built for**: Experimenting with AI-first software development and Spec-Driven Development
-
-**Impact**:
-
-- Open-source project
-- Being rebuilt with an AI-native workflow
-- Reference project for documenting my development process
-
-**My Role**: Product Design · Frontend Development
-
+- I'm currently focused on automating my product building process and documenting what I learn along the way.
 
 ## TECHNICAL SKILLS
 
