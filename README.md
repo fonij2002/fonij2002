@@ -22,27 +22,27 @@
 
 <p align="center">
   <a href="https://www.instagram.com/fonij2002" target="_blank">
-    <img src="./assets/social/instagram.svg" alt="Instagram" width="48" height="48" />
+    <img src="./assets/social/instagram.svg" alt="Instagram" width="32" height="32" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.youtube.com/@Fonij2002" target="_blank">
-    <img src="./assets/social/youtube.svg" alt="YouTube" width="48" height="48" />
+    <img src="./assets/social/youtube.svg" alt="YouTube" width="32" height="32" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://medium.com/@fonij2002" target="_blank">
-    <img src="./assets/social/medium.svg" alt="Medium" width="48" height="48" />
+    <img src="./assets/social/medium.svg" alt="Medium" width="32" height="32" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://x.com/fonij2002" target="_blank">
-    <img src="./assets/social/x.svg" alt="X" width="48" height="48"  />
+    <img src="./assets/social/x.svg" alt="X" width="32" height="32" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/foroozan-iraji" target="_blank">
-    <img src="./assets/social/linkedin.svg" alt="LinkedIn" width="48" height="48" />
+    <img src="./assets/social/linkedin.svg" alt="LinkedIn" width="32" height="32" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="mailto:fonij2002@gmail.com" target="_blank">
-    <img src="./assets/social/email.svg" alt="Email" width="48" height="48" />
+    <img src="./assets/social/email.svg" alt="Email" width="32" height="32" />
   </a>
 </p>
 
