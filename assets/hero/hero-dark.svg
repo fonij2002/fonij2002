@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">Foroozan Iraji — Product Engineer</title>
+  <desc id="desc">Passionate about combining technology, product thinking, and business strategy to build products that solve real problems.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#100b16" />
+      <stop offset="0.52" stop-color="#0a1013" />
+      <stop offset="1" stop-color="#071014" />
+    </linearGradient>
+    <radialGradient id="fuchsia">
+      <stop offset="0" stop-color="#c026d3" stop-opacity="0.36" />
+      <stop offset="1" stop-color="#c026d3" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cyan">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.27" />
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="violet">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.20" />
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clip">
+      <rect width="1200" height="430" rx="28" />
+    </clipPath>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.16" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="430" rx="28" fill="url(#base)" />
+  <g clip-path="url(#clip)">
+  <ellipse cx="120" cy="150" rx="390" ry="310" fill="url(#fuchsia)" />
+  <ellipse cx="1110" cy="145" rx="390" ry="320" fill="url(#cyan)" />
+  <ellipse cx="600" cy="420" rx="420" ry="210" fill="url(#violet)" />
+  <path d="M80 78H1120" stroke="url(#line)" />
+
+  <g fill="#f5f5f5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="600" y="125" text-anchor="middle" font-size="52" font-weight="750" letter-spacing="-2.2">Hi! I'm Foroozan,</text>
+    <text x="600" y="189" text-anchor="middle" font-size="52" font-weight="750" letter-spacing="-2.2">a Product Engineer.</text>
+    <text x="600" y="247" text-anchor="middle" font-size="21" font-weight="400" fill="#d1d5db">Passionate about combining technology, product thinking, and business strategy</text>
+    <text x="600" y="279" text-anchor="middle" font-size="21" font-weight="400" fill="#d1d5db">to build products that solve real problems.</text>
+  </g>
+    
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="429" rx="28" fill="none" stroke="#ffffff" stroke-opacity="0.10" />
+</svg>
