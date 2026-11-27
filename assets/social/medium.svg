@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <title>Medium</title>
+  <g fill="#A3A3A3">
+    <ellipse cx="5.1" cy="12" rx="4.5" ry="5.6"/>
+    <ellipse cx="12.8" cy="12" rx="2.3" ry="5.6"/>
+    <ellipse cx="18.3" cy="12" rx="0.9" ry="5.3"/>
+  </g>
+</svg>

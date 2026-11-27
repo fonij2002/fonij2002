@@ -1,4 +1,4 @@
-<p align="center">
+<h3 align="center">
   <a href="https://fonij2002.com/">Me</a>
   &nbsp;·&nbsp;
   <a href="https://fonij2002.com/thoughts/">Thoughts</a>
@@ -7,8 +7,8 @@
   &nbsp;·&nbsp;
   <a href="https://fonij2002.com/products/">Products</a>
   &nbsp;·&nbsp;
-  <a href="https://fonij2002.com/build-with-me/"><strong>Build with Me ↗</strong></a>
-</p>
+  <a href="https://fonij2002.com/build-with-me/">Build with Me ↗</a>
+</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero/hero-dark.svg" />
@@ -21,10 +21,26 @@
 </picture>
 
 <p align="center">
+  <a href="https://www.instagram.com/fonij2002">
+    <img src="./assets/social/instagram.svg" width="32" alt="Instagram" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@Fonij2002">
+    <img src="./assets/social/youtube.svg" width="32" alt="YouTube" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://medium.com/@fonij2002">
+    <img src="./assets/social/medium.svg" width="32" alt="Medium" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/fonij2002">
+    <img src="./assets/social/x.svg" width="32" alt="X" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/foroozan-iraji" title="LinkedIn">
     <img src="./assets/social/linkedin.svg" alt="LinkedIn" width="48" height="48" />
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="mailto:fonij2002@gmail.com" title="Email">
     <img src="./assets/social/email.svg" alt="Email" width="48" height="48" />
   </a>

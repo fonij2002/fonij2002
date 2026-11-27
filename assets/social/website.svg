@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
-  <title id="title">Website</title>
-  <rect x="1" y="1" width="62" height="62" rx="18" fill="#121820" stroke="#ffffff" stroke-opacity="0.16" />
-  <g fill="none" stroke="#f3f4f6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="32" cy="32" r="17" />
-    <path d="M15 32h34M32 15c5 5.1 7.5 10.8 7.5 17S37 43.9 32 49M32 15c-5 5.1-7.5 10.8-7.5 17S27 43.9 32 49" />
-  </g>
-</svg>
