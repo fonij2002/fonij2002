@@ -1,13 +1,13 @@
 <h3 align="center">
-  <a href="https://fonij2002.com/">Me</a>
+  <a href="https://fonij2002.com/" target="_blank">Me</a>
   &nbsp;·&nbsp;
-  <a href="https://fonij2002.com/thoughts/">Thoughts</a>
+  <a href="https://fonij2002.com/thoughts/" target="_blank">Thoughts</a>
   &nbsp;·&nbsp;
-  <a href="https://fonij2002.com/notes/">Notes</a>
+  <a href="https://fonij2002.com/notes/" target="_blank">Notes</a>
   &nbsp;·&nbsp;
-  <a href="https://fonij2002.com/products/">Products</a>
+  <a href="https://fonij2002.com/products/" target="_blank">Products</a>
   &nbsp;·&nbsp;
-  <a href="https://fonij2002.com/build-with-me/">Build with Me ↗</a>
+  <a href="https://fonij2002.com/build-with-me/" target="_blank">Build with Me ↗</a>
 </h3>
 
 <picture>
@@ -21,27 +21,27 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.instagram.com/fonij2002">
-    <img src="./assets/social/instagram.svg" width="32" alt="Instagram" />
+  <a href="https://www.instagram.com/fonij2002" target="_blank">
+    <img src="./assets/social/instagram.svg" alt="Instagram" width="48" height="48" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@Fonij2002">
-    <img src="./assets/social/youtube.svg" width="32" alt="YouTube" />
+  <a href="https://www.youtube.com/@Fonij2002" target="_blank">
+    <img src="./assets/social/youtube.svg" alt="YouTube" width="48" height="48" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://medium.com/@fonij2002">
-    <img src="./assets/social/medium.svg" width="32" alt="Medium" />
+  <a href="https://medium.com/@fonij2002" target="_blank">
+    <img src="./assets/social/medium.svg" alt="Medium" width="48" height="48" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/fonij2002">
-    <img src="./assets/social/x.svg" width="32" alt="X" />
+  <a href="https://x.com/fonij2002" target="_blank">
+    <img src="./assets/social/x.svg" alt="X" width="48" height="48"  />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/foroozan-iraji" title="LinkedIn">
+  <a href="https://www.linkedin.com/in/foroozan-iraji" target="_blank">
     <img src="./assets/social/linkedin.svg" alt="LinkedIn" width="48" height="48" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:fonij2002@gmail.com" title="Email">
+  <a href="mailto:fonij2002@gmail.com" target="_blank">
     <img src="./assets/social/email.svg" alt="Email" width="48" height="48" />
   </a>
 </p>
